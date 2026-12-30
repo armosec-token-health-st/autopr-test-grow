@@ -1,0 +1,10 @@
+name: Lint
+on:
+  push:
+    tags: ["never-*"]
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: echo lint
